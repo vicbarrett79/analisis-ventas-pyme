@@ -1,0 +1,16 @@
+# Datos sensibles del cliente
+ventas_limpias.csv
+grafico_productos.png
+grafico_clientes.png
+*.xlsx
+*.db
+
+# Archivos de práctica (no son parte del proyecto)
+conectar_bd.py
+mineria.py
+universo.py
+analisis.py
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
